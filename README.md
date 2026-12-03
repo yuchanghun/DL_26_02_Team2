@@ -6,7 +6,7 @@
 
 - 데이터: Google Speech Commands v0.02 (CC BY 4.0), 35개 단어, 105,829개 녹음. 노트북이 torchaudio로 내려받는다
 - 환경: Colab T4 GPU, PyTorch + torchaudio (로컬은 conda 환경 `team`: torch 2.11, torchaudio 2.11)
-- 기간: 2026-11-16 ~ 2026-12-07
+- 기간: 2026-11-16 ~ 2026-12-14 (최종 제출 12월 14일 오후 12시 55분)
 
 ## 노트북
 | 파일 | 내용 |
