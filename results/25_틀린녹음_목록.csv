@@ -1,0 +1,327 @@
+﻿zip안_파일,원래경로,단어,묶음,정답,A답,B답,B확신도,구분,B가놓침,원인분류,판단근거
+1_B만틀림/down__A-down__B-no__1a73dcd1_nohash_0.wav,speech_commands_v0.02/down/1a73dcd1_nohash_0.wav,down,command,down,down,no,0.5432,1_B만틀림,,,
+3_둘다틀림/down__A-other__B-stop__30276d03_nohash_1.wav,speech_commands_v0.02/down/30276d03_nohash_1.wav,down,command,down,other,stop,0.9949,3_둘다틀림,,소리가 작거나 잡음이 큼,"배경 잡음이 전 구간에 깔림(추정 SNR 18 dB), 말소리는 0.65초 이후"
+1_B만틀림/down__A-down__B-no__368bedd4_nohash_0.wav,speech_commands_v0.02/down/368bedd4_nohash_0.wav,down,command,down,down,no,0.7621,1_B만틀림,,소리가 닮음,또렷한 녹음. down과 no는 끝소리(n)·모음이 비슷
+1_B만틀림/down__A-down__B-other__3a929277_nohash_3.wav,speech_commands_v0.02/down/3a929277_nohash_3.wav,down,command,down,down,other,0.5748,1_B만틀림,예,모르겠음,또렷하고 잘리지 않음(SNR 50 dB). 들어서 확인 필요
+1_B만틀림/down__A-down__B-other__55feffd5_nohash_0.wav,speech_commands_v0.02/down/55feffd5_nohash_0.wav,down,command,down,down,other,0.5994,1_B만틀림,예,,
+1_B만틀림/down__A-down__B-other__5b32733e_nohash_0.wav,speech_commands_v0.02/down/5b32733e_nohash_0.wav,down,command,down,down,other,0.7631,1_B만틀림,예,,
+1_B만틀림/down__A-down__B-other__5b32733e_nohash_1.wav,speech_commands_v0.02/down/5b32733e_nohash_1.wav,down,command,down,down,other,0.2898,1_B만틀림,예,,
+3_둘다틀림/down__A-other__B-other__64e48f55_nohash_1.wav,speech_commands_v0.02/down/64e48f55_nohash_1.wav,down,command,down,other,other,0.474,3_둘다틀림,예,말이 잘림,0.87초에야 말이 시작돼 파일 끝에서 잘림
+1_B만틀림/down__A-down__B-no__6c0f6493_nohash_1.wav,speech_commands_v0.02/down/6c0f6493_nohash_1.wav,down,command,down,down,no,0.8354,1_B만틀림,,,
+2_A만틀림/down__A-other__B-down__7195ffa6_nohash_2.wav,speech_commands_v0.02/down/7195ffa6_nohash_2.wav,down,command,down,other,down,0.6724,2_A만틀림,,,
+3_둘다틀림/down__A-other__B-other__7622d95b_nohash_1.wav,speech_commands_v0.02/down/7622d95b_nohash_1.wav,down,command,down,other,other,0.7613,3_둘다틀림,예,소리가 작거나 잡음이 큼,말소리가 보이지 않고 잡음만 있음(SNR 12 dB)
+1_B만틀림/down__A-down__B-no__7c1d8533_nohash_0.wav,speech_commands_v0.02/down/7c1d8533_nohash_0.wav,down,command,down,down,no,0.9857,1_B만틀림,,,
+3_둘다틀림/down__A-no__B-no__7c1d8533_nohash_1.wav,speech_commands_v0.02/down/7c1d8533_nohash_1.wav,down,command,down,no,no,0.9999,3_둘다틀림,,정답이 틀림,"또렷한 녹음인데 A·B 모두 no로 확신(0.9999). 라벨 의심, 들어서 확인 필요"
+2_A만틀림/down__A-other__B-down__8a90cf67_nohash_0.wav,speech_commands_v0.02/down/8a90cf67_nohash_0.wav,down,command,down,other,down,0.9074,2_A만틀림,,,
+2_A만틀림/down__A-other__B-down__8a90cf67_nohash_2.wav,speech_commands_v0.02/down/8a90cf67_nohash_2.wav,down,command,down,other,down,0.7647,2_A만틀림,,소리가 작거나 잡음이 큼,화자 8a90cf67: 전 대역 큰 잡음(SNR 10 dB)
+1_B만틀림/down__A-down__B-other__a957fef5_nohash_0.wav,speech_commands_v0.02/down/a957fef5_nohash_0.wav,down,command,down,down,other,0.6948,1_B만틀림,예,,
+1_B만틀림/down__A-down__B-go__b7a6f709_nohash_0.wav,speech_commands_v0.02/down/b7a6f709_nohash_0.wav,down,command,down,down,go,0.4872,1_B만틀림,,소리가 닮음,작지만 또렷. down과 go는 모음이 비슷
+1_B만틀림/down__A-down__B-on__ce0cb033_nohash_2.wav,speech_commands_v0.02/down/ce0cb033_nohash_2.wav,down,command,down,down,on,0.6764,1_B만틀림,,,
+1_B만틀림/down__A-down__B-other__fa52ddf6_nohash_1.wav,speech_commands_v0.02/down/fa52ddf6_nohash_1.wav,down,command,down,down,other,0.666,1_B만틀림,예,,
+1_B만틀림/go__A-go__B-other__067f61e2_nohash_1.wav,speech_commands_v0.02/go/067f61e2_nohash_1.wav,go,command,go,go,other,0.6287,1_B만틀림,예,,
+3_둘다틀림/go__A-up__B-other__07de53d3_nohash_1.wav,speech_commands_v0.02/go/07de53d3_nohash_1.wav,go,command,go,up,other,0.9643,3_둘다틀림,예,,
+3_둘다틀림/go__A-other__B-other__171edea9_nohash_0.wav,speech_commands_v0.02/go/171edea9_nohash_0.wav,go,command,go,other,other,0.7933,3_둘다틀림,예,,
+1_B만틀림/go__A-go__B-other__171edea9_nohash_3.wav,speech_commands_v0.02/go/171edea9_nohash_3.wav,go,command,go,go,other,0.9667,1_B만틀림,예,모르겠음,또렷하고 짧은 발음(SNR 40 dB). 들어서 확인 필요
+3_둘다틀림/go__A-other__B-other__30276d03_nohash_1.wav,speech_commands_v0.02/go/30276d03_nohash_1.wav,go,command,go,other,other,0.9944,3_둘다틀림,예,소리가 작거나 잡음이 큼,말소리 뒤로 긴 잡음이 파일 끝까지 이어짐(SNR 21 dB)
+3_둘다틀림/go__A-other__B-other__30276d03_nohash_2.wav,speech_commands_v0.02/go/30276d03_nohash_2.wav,go,command,go,other,other,0.5625,3_둘다틀림,예,,
+1_B만틀림/go__A-go__B-off__56eb74ae_nohash_1.wav,speech_commands_v0.02/go/56eb74ae_nohash_1.wav,go,command,go,go,off,0.7353,1_B만틀림,,,
+1_B만틀림/go__A-go__B-on__56eb74ae_nohash_3.wav,speech_commands_v0.02/go/56eb74ae_nohash_3.wav,go,command,go,go,on,0.5735,1_B만틀림,,소리가 닮음,또렷. go와 on은 모음(o)이 비슷
+3_둘다틀림/go__A-other__B-other__5b32733e_nohash_0.wav,speech_commands_v0.02/go/5b32733e_nohash_0.wav,go,command,go,other,other,0.756,3_둘다틀림,예,,
+3_둘다틀림/go__A-other__B-other__5b32733e_nohash_1.wav,speech_commands_v0.02/go/5b32733e_nohash_1.wav,go,command,go,other,other,0.6909,3_둘다틀림,예,,
+3_둘다틀림/go__A-other__B-down__5fadb538_nohash_0.wav,speech_commands_v0.02/go/5fadb538_nohash_0.wav,go,command,go,other,down,0.9057,3_둘다틀림,,,
+1_B만틀림/go__A-go__B-no__5fadb538_nohash_2.wav,speech_commands_v0.02/go/5fadb538_nohash_2.wav,go,command,go,go,no,0.7476,1_B만틀림,,,
+1_B만틀림/go__A-go__B-other__794cdfc5_nohash_1.wav,speech_commands_v0.02/go/794cdfc5_nohash_1.wav,go,command,go,go,other,0.6583,1_B만틀림,예,소리가 작거나 잡음이 큼,말소리가 짧고 뒤에 잡음이 이어짐(SNR 21 dB)
+3_둘다틀림/go__A-other__B-other__7c1d8533_nohash_1.wav,speech_commands_v0.02/go/7c1d8533_nohash_1.wav,go,command,go,other,other,0.7954,3_둘다틀림,예,,
+1_B만틀림/go__A-go__B-other__7c1d8533_nohash_4.wav,speech_commands_v0.02/go/7c1d8533_nohash_4.wav,go,command,go,go,other,0.3943,1_B만틀림,예,,
+1_B만틀림/go__A-go__B-other__827421c4_nohash_0.wav,speech_commands_v0.02/go/827421c4_nohash_0.wav,go,command,go,go,other,0.7486,1_B만틀림,예,,
+3_둘다틀림/go__A-other__B-down__8a90cf67_nohash_0.wav,speech_commands_v0.02/go/8a90cf67_nohash_0.wav,go,command,go,other,down,0.4499,3_둘다틀림,,,
+3_둘다틀림/go__A-other__B-down__8a90cf67_nohash_2.wav,speech_commands_v0.02/go/8a90cf67_nohash_2.wav,go,command,go,other,down,0.5104,3_둘다틀림,,,
+1_B만틀림/go__A-go__B-other__b5eb4f9b_nohash_0.wav,speech_commands_v0.02/go/b5eb4f9b_nohash_0.wav,go,command,go,go,other,0.9862,1_B만틀림,예,말이 잘림,0.5초에 시작한 말이 파일 끝까지 이어져 잘림
+1_B만틀림/go__A-go__B-down__bdee441c_nohash_0.wav,speech_commands_v0.02/go/bdee441c_nohash_0.wav,go,command,go,go,down,0.6197,1_B만틀림,,소리가 닮음,또렷. go와 down은 모음이 비슷
+1_B만틀림/go__A-go__B-other__bdee441c_nohash_2.wav,speech_commands_v0.02/go/bdee441c_nohash_2.wav,go,command,go,go,other,0.8146,1_B만틀림,예,,
+1_B만틀림/go__A-go__B-other__bdee441c_nohash_4.wav,speech_commands_v0.02/go/bdee441c_nohash_4.wav,go,command,go,go,other,0.8278,1_B만틀림,예,,
+1_B만틀림/go__A-go__B-no__c4e1f6e0_nohash_0.wav,speech_commands_v0.02/go/c4e1f6e0_nohash_0.wav,go,command,go,go,no,0.8659,1_B만틀림,,,
+1_B만틀림/go__A-go__B-down__cc8b3228_nohash_2.wav,speech_commands_v0.02/go/cc8b3228_nohash_2.wav,go,command,go,go,down,0.7027,1_B만틀림,,,
+1_B만틀림/go__A-go__B-no__e71a9381_nohash_0.wav,speech_commands_v0.02/go/e71a9381_nohash_0.wav,go,command,go,go,no,0.7922,1_B만틀림,,,
+1_B만틀림/go__A-go__B-stop__ef77b778_nohash_2.wav,speech_commands_v0.02/go/ef77b778_nohash_2.wav,go,command,go,go,stop,0.9733,1_B만틀림,,,
+3_둘다틀림/go__A-other__B-other__f6a380e7_nohash_0.wav,speech_commands_v0.02/go/f6a380e7_nohash_0.wav,go,command,go,other,other,0.7288,3_둘다틀림,예,소리가 작거나 잡음이 큼,"0.43초짜리 짧은 파일, 말소리가 거의 안 보임(SNR 14 dB)"
+1_B만틀림/left__A-left__B-other__171b56dc_nohash_0.wav,speech_commands_v0.02/left/171b56dc_nohash_0.wav,left,command,left,left,other,0.8063,1_B만틀림,예,,
+1_B만틀림/left__A-left__B-other__264f471d_nohash_3.wav,speech_commands_v0.02/left/264f471d_nohash_3.wav,left,command,left,left,other,0.5033,1_B만틀림,예,,
+1_B만틀림/left__A-left__B-other__30276d03_nohash_1.wav,speech_commands_v0.02/left/30276d03_nohash_1.wav,left,command,left,left,other,0.626,1_B만틀림,예,,
+1_B만틀림/left__A-left__B-other__30f6e665_nohash_0.wav,speech_commands_v0.02/left/30f6e665_nohash_0.wav,left,command,left,left,other,0.5673,1_B만틀림,예,,
+3_둘다틀림/left__A-other__B-other__55feffd5_nohash_0.wav,speech_commands_v0.02/left/55feffd5_nohash_0.wav,left,command,left,other,other,0.6575,3_둘다틀림,예,소리가 작거나 잡음이 큼,말소리 없이 잡음만(SNR 0 dB)
+3_둘다틀림/left__A-other__B-other__7464b22e_nohash_0.wav,speech_commands_v0.02/left/7464b22e_nohash_0.wav,left,command,left,other,other,0.506,3_둘다틀림,예,,
+3_둘다틀림/left__A-other__B-other__7622d95b_nohash_1.wav,speech_commands_v0.02/left/7622d95b_nohash_1.wav,left,command,left,other,other,0.7283,3_둘다틀림,예,,
+1_B만틀림/left__A-left__B-yes__7c1d8533_nohash_0.wav,speech_commands_v0.02/left/7c1d8533_nohash_0.wav,left,command,left,left,yes,0.6789,1_B만틀림,,소리가 닮음,또렷. left와 yes는 모음(e)이 같음
+1_B만틀림/left__A-left__B-yes__8a90cf67_nohash_0.wav,speech_commands_v0.02/left/8a90cf67_nohash_0.wav,left,command,left,left,yes,0.8865,1_B만틀림,,,
+1_B만틀림/left__A-left__B-other__a6d586b7_nohash_1.wav,speech_commands_v0.02/left/a6d586b7_nohash_1.wav,left,command,left,left,other,0.8141,1_B만틀림,예,,
+2_A만틀림/left__A-right__B-left__c842b5e4_nohash_0.wav,speech_commands_v0.02/left/c842b5e4_nohash_0.wav,left,command,left,right,left,0.6479,2_A만틀림,,,
+3_둘다틀림/left__A-other__B-other__f603e3f9_nohash_0.wav,speech_commands_v0.02/left/f603e3f9_nohash_0.wav,left,command,left,other,other,0.6436,3_둘다틀림,예,,
+1_B만틀림/left__A-left__B-other__f6a380e7_nohash_0.wav,speech_commands_v0.02/left/f6a380e7_nohash_0.wav,left,command,left,left,other,0.8381,1_B만틀림,예,말이 잘림,"0.43초짜리 파일, 말이 끝에서 잘림"
+1_B만틀림/left__A-left__B-other__fa52ddf6_nohash_0.wav,speech_commands_v0.02/left/fa52ddf6_nohash_0.wav,left,command,left,left,other,0.748,1_B만틀림,예,,
+1_B만틀림/left__A-left__B-other__fa52ddf6_nohash_4.wav,speech_commands_v0.02/left/fa52ddf6_nohash_4.wav,left,command,left,left,other,0.9429,1_B만틀림,예,,
+2_A만틀림/no__A-other__B-no__171edea9_nohash_2.wav,speech_commands_v0.02/no/171edea9_nohash_2.wav,no,command,no,other,no,0.6217,2_A만틀림,,모르겠음,"또렷하고 잘리지 않음. A만 놓침, 들어서 확인 필요"
+3_둘다틀림/no__A-other__B-other__1a73dcd1_nohash_0.wav,speech_commands_v0.02/no/1a73dcd1_nohash_0.wav,no,command,no,other,other,0.832,3_둘다틀림,예,,
+3_둘다틀림/no__A-other__B-other__1a73dcd1_nohash_1.wav,speech_commands_v0.02/no/1a73dcd1_nohash_1.wav,no,command,no,other,other,0.7892,3_둘다틀림,예,,
+3_둘다틀림/no__A-other__B-other__1a73dcd1_nohash_2.wav,speech_commands_v0.02/no/1a73dcd1_nohash_2.wav,no,command,no,other,other,0.7566,3_둘다틀림,예,,
+3_둘다틀림/no__A-other__B-other__24cab2cb_nohash_1.wav,speech_commands_v0.02/no/24cab2cb_nohash_1.wav,no,command,no,other,other,0.534,3_둘다틀림,예,말이 잘림,"0.51초짜리 파일, 말이 파일 끝에서 잘림"
+1_B만틀림/no__A-no__B-other__2f421e88_nohash_0.wav,speech_commands_v0.02/no/2f421e88_nohash_0.wav,no,command,no,no,other,0.4625,1_B만틀림,예,,
+3_둘다틀림/no__A-other__B-other__55feffd5_nohash_2.wav,speech_commands_v0.02/no/55feffd5_nohash_2.wav,no,command,no,other,other,0.6142,3_둘다틀림,예,,
+2_A만틀림/no__A-other__B-no__7195ffa6_nohash_1.wav,speech_commands_v0.02/no/7195ffa6_nohash_1.wav,no,command,no,other,no,0.9175,2_A만틀림,,말이 잘림,"0.73초짜리 파일, 말이 파일 끝에서 잘림"
+3_둘다틀림/no__A-other__B-other__7622d95b_nohash_0.wav,speech_commands_v0.02/no/7622d95b_nohash_0.wav,no,command,no,other,other,0.7924,3_둘다틀림,예,소리가 작거나 잡음이 큼,화자 7622d95b: 말소리 없이 잡음만(SNR 0 dB)
+3_둘다틀림/no__A-other__B-other__7622d95b_nohash_1.wav,speech_commands_v0.02/no/7622d95b_nohash_1.wav,no,command,no,other,other,0.724,3_둘다틀림,예,소리가 작거나 잡음이 큼,화자 7622d95b: 말소리 없이 잡음만(SNR 0 dB)
+3_둘다틀림/no__A-other__B-other__7622d95b_nohash_2.wav,speech_commands_v0.02/no/7622d95b_nohash_2.wav,no,command,no,other,other,0.7533,3_둘다틀림,예,,
+3_둘다틀림/no__A-other__B-left__7622d95b_nohash_3.wav,speech_commands_v0.02/no/7622d95b_nohash_3.wav,no,command,no,other,left,0.3466,3_둘다틀림,,,
+1_B만틀림/no__A-no__B-other__79b37d3a_nohash_1.wav,speech_commands_v0.02/no/79b37d3a_nohash_1.wav,no,command,no,no,other,0.5324,1_B만틀림,예,말이 잘림,"0.60초짜리 파일, 말이 끝에서 잘림"
+1_B만틀림/no__A-no__B-other__79b37d3a_nohash_2.wav,speech_commands_v0.02/no/79b37d3a_nohash_2.wav,no,command,no,no,other,0.6303,1_B만틀림,예,,
+3_둘다틀림/no__A-go__B-go__7c1d8533_nohash_1.wav,speech_commands_v0.02/no/7c1d8533_nohash_1.wav,no,command,no,go,go,0.5066,3_둘다틀림,,,
+1_B만틀림/no__A-no__B-go__7c1d8533_nohash_2.wav,speech_commands_v0.02/no/7c1d8533_nohash_2.wav,no,command,no,no,go,0.5671,1_B만틀림,,,
+1_B만틀림/no__A-no__B-other__8523766b_nohash_0.wav,speech_commands_v0.02/no/8523766b_nohash_0.wav,no,command,no,no,other,0.9625,1_B만틀림,예,,
+2_A만틀림/no__A-other__B-no__85c60942_nohash_0.wav,speech_commands_v0.02/no/85c60942_nohash_0.wav,no,command,no,other,no,0.3466,2_A만틀림,,,
+1_B만틀림/no__A-no__B-other__85c60942_nohash_1.wav,speech_commands_v0.02/no/85c60942_nohash_1.wav,no,command,no,no,other,0.56,1_B만틀림,예,,
+2_A만틀림/no__A-down__B-no__88f8a99c_nohash_0.wav,speech_commands_v0.02/no/88f8a99c_nohash_0.wav,no,command,no,down,no,0.4744,2_A만틀림,,,
+3_둘다틀림/no__A-other__B-other__8a90cf67_nohash_0.wav,speech_commands_v0.02/no/8a90cf67_nohash_0.wav,no,command,no,other,other,0.7154,3_둘다틀림,예,,
+3_둘다틀림/no__A-other__B-other__8a90cf67_nohash_1.wav,speech_commands_v0.02/no/8a90cf67_nohash_1.wav,no,command,no,other,other,0.9862,3_둘다틀림,예,소리가 작거나 잡음이 큼,화자 8a90cf67: 전 대역 큰 잡음(SNR 10 dB)
+3_둘다틀림/no__A-other__B-other__8a90cf67_nohash_2.wav,speech_commands_v0.02/no/8a90cf67_nohash_2.wav,no,command,no,other,other,0.7278,3_둘다틀림,예,소리가 작거나 잡음이 큼,화자 8a90cf67: 전 대역 큰 잡음(SNR 10 dB)
+1_B만틀림/no__A-no__B-other__989a2213_nohash_0.wav,speech_commands_v0.02/no/989a2213_nohash_0.wav,no,command,no,no,other,0.4212,1_B만틀림,예,,
+2_A만틀림/no__A-other__B-no__b7a6f709_nohash_0.wav,speech_commands_v0.02/no/b7a6f709_nohash_0.wav,no,command,no,other,no,0.9929,2_A만틀림,,,
+3_둘다틀림/no__A-go__B-go__b7a6f709_nohash_1.wav,speech_commands_v0.02/no/b7a6f709_nohash_1.wav,no,command,no,go,go,0.7789,3_둘다틀림,,소리가 닮음,작지만 또렷. no와 go는 모음이 같음
+1_B만틀림/no__A-no__B-other__bdee441c_nohash_3.wav,speech_commands_v0.02/no/bdee441c_nohash_3.wav,no,command,no,no,other,0.6062,1_B만틀림,예,모르겠음,또렷하고 잘리지 않음(SNR 33 dB). 들어서 확인 필요
+1_B만틀림/no__A-no__B-other__d3831f6a_nohash_0.wav,speech_commands_v0.02/no/d3831f6a_nohash_0.wav,no,command,no,no,other,0.9464,1_B만틀림,예,,
+1_B만틀림/no__A-no__B-down__d55aa56c_nohash_0.wav,speech_commands_v0.02/no/d55aa56c_nohash_0.wav,no,command,no,no,down,0.9956,1_B만틀림,,소리가 닮음,또렷. no와 down은 n소리·모음이 비슷(B 확신도 0.996)
+1_B만틀림/no__A-no__B-go__e11fbc6e_nohash_2.wav,speech_commands_v0.02/no/e11fbc6e_nohash_2.wav,no,command,no,no,go,0.8792,1_B만틀림,,,
+1_B만틀림/no__A-no__B-other__e54a0f16_nohash_1.wav,speech_commands_v0.02/no/e54a0f16_nohash_1.wav,no,command,no,no,other,0.7039,1_B만틀림,예,,
+3_둘다틀림/no__A-other__B-other__e718c302_nohash_0.wav,speech_commands_v0.02/no/e718c302_nohash_0.wav,no,command,no,other,other,0.9996,3_둘다틀림,예,,
+1_B만틀림/no__A-no__B-other__ef77b778_nohash_2.wav,speech_commands_v0.02/no/ef77b778_nohash_2.wav,no,command,no,no,other,0.4098,1_B만틀림,예,,
+3_둘다틀림/no__A-down__B-other__f603e3f9_nohash_0.wav,speech_commands_v0.02/no/f603e3f9_nohash_0.wav,no,command,no,down,other,0.6598,3_둘다틀림,예,,
+3_둘다틀림/off__A-up__B-up__0ea9c8ce_nohash_3.wav,speech_commands_v0.02/off/0ea9c8ce_nohash_3.wav,off,command,off,up,up,0.4135,3_둘다틀림,,말이 잘림,"0.85초에 시작해 끝의 f가 잘림, up처럼 들림"
+2_A만틀림/off__A-up__B-off__19b05529_nohash_0.wav,speech_commands_v0.02/off/19b05529_nohash_0.wav,off,command,off,up,off,0.6283,2_A만틀림,,소리가 닮음,매우 큰 녹음(최대 0 dBFS)에 웅웅 소리. off와 up은 모음이 비슷
+2_A만틀림/off__A-up__B-off__19b05529_nohash_1.wav,speech_commands_v0.02/off/19b05529_nohash_1.wav,off,command,off,up,off,0.543,2_A만틀림,,소리가 닮음,같은 화자. off와 up은 모음이 비슷
+3_둘다틀림/off__A-other__B-other__1a73dcd1_nohash_0.wav,speech_commands_v0.02/off/1a73dcd1_nohash_0.wav,off,command,off,other,other,0.6975,3_둘다틀림,예,,
+2_A만틀림/off__A-up__B-off__1e02ffc5_nohash_2.wav,speech_commands_v0.02/off/1e02ffc5_nohash_2.wav,off,command,off,up,off,0.9534,2_A만틀림,,,
+1_B만틀림/off__A-off__B-up__264f471d_nohash_0.wav,speech_commands_v0.02/off/264f471d_nohash_0.wav,off,command,off,off,up,0.9843,1_B만틀림,,,
+1_B만틀림/off__A-off__B-up__2c727642_nohash_0.wav,speech_commands_v0.02/off/2c727642_nohash_0.wav,off,command,off,off,up,0.9679,1_B만틀림,,,
+1_B만틀림/off__A-off__B-on__39afb88e_nohash_0.wav,speech_commands_v0.02/off/39afb88e_nohash_0.wav,off,command,off,off,on,0.6932,1_B만틀림,,,
+1_B만틀림/off__A-off__B-up__3bdf05d3_nohash_0.wav,speech_commands_v0.02/off/3bdf05d3_nohash_0.wav,off,command,off,off,up,0.7512,1_B만틀림,,소리가 닮음,또렷. off와 up은 모음이 비슷
+2_A만틀림/off__A-up__B-off__41285056_nohash_0.wav,speech_commands_v0.02/off/41285056_nohash_0.wav,off,command,off,up,off,0.9084,2_A만틀림,,,
+2_A만틀림/off__A-up__B-off__41285056_nohash_1.wav,speech_commands_v0.02/off/41285056_nohash_1.wav,off,command,off,up,off,0.9205,2_A만틀림,,소리가 닮음,또렷. off와 up은 모음이 비슷
+2_A만틀림/off__A-other__B-off__45692b02_nohash_3.wav,speech_commands_v0.02/off/45692b02_nohash_3.wav,off,command,off,other,off,0.9804,2_A만틀림,,,
+1_B만틀림/off__A-off__B-up__525eaa62_nohash_3.wav,speech_commands_v0.02/off/525eaa62_nohash_3.wav,off,command,off,off,up,0.9542,1_B만틀림,,,
+3_둘다틀림/off__A-other__B-other__55feffd5_nohash_0.wav,speech_commands_v0.02/off/55feffd5_nohash_0.wav,off,command,off,other,other,0.6707,3_둘다틀림,예,,
+1_B만틀림/off__A-off__B-other__55feffd5_nohash_1.wav,speech_commands_v0.02/off/55feffd5_nohash_1.wav,off,command,off,off,other,0.3367,1_B만틀림,예,,
+3_둘다틀림/off__A-other__B-other__5b32733e_nohash_0.wav,speech_commands_v0.02/off/5b32733e_nohash_0.wav,off,command,off,other,other,0.8243,3_둘다틀림,예,,
+1_B만틀림/off__A-off__B-up__5fadb538_nohash_0.wav,speech_commands_v0.02/off/5fadb538_nohash_0.wav,off,command,off,off,up,0.7539,1_B만틀림,,,
+3_둘다틀림/off__A-up__B-up__7464b22e_nohash_1.wav,speech_commands_v0.02/off/7464b22e_nohash_1.wav,off,command,off,up,up,0.6561,3_둘다틀림,,,
+3_둘다틀림/off__A-other__B-other__7622d95b_nohash_0.wav,speech_commands_v0.02/off/7622d95b_nohash_0.wav,off,command,off,other,other,0.7845,3_둘다틀림,예,,
+1_B만틀림/off__A-off__B-up__794cdfc5_nohash_1.wav,speech_commands_v0.02/off/794cdfc5_nohash_1.wav,off,command,off,off,up,0.6398,1_B만틀림,,,
+3_둘다틀림/off__A-on__B-go__86478fab_nohash_0.wav,speech_commands_v0.02/off/86478fab_nohash_0.wav,off,command,off,on,go,0.9206,3_둘다틀림,,,
+1_B만틀림/off__A-off__B-up__8a90cf67_nohash_1.wav,speech_commands_v0.02/off/8a90cf67_nohash_1.wav,off,command,off,off,up,0.5193,1_B만틀림,,,
+1_B만틀림/off__A-off__B-other__8a90cf67_nohash_3.wav,speech_commands_v0.02/off/8a90cf67_nohash_3.wav,off,command,off,off,other,0.7192,1_B만틀림,예,,
+2_A만틀림/off__A-on__B-off__a957fef5_nohash_2.wav,speech_commands_v0.02/off/a957fef5_nohash_2.wav,off,command,off,on,off,0.4655,2_A만틀림,,,
+2_A만틀림/off__A-other__B-off__b487da60_nohash_1.wav,speech_commands_v0.02/off/b487da60_nohash_1.wav,off,command,off,other,off,0.8273,2_A만틀림,,,
+1_B만틀림/off__A-off__B-on__b5eb4f9b_nohash_1.wav,speech_commands_v0.02/off/b5eb4f9b_nohash_1.wav,off,command,off,off,on,0.4697,1_B만틀림,,,
+2_A만틀림/off__A-other__B-off__b7a6f709_nohash_1.wav,speech_commands_v0.02/off/b7a6f709_nohash_1.wav,off,command,off,other,off,0.893,2_A만틀림,,모르겠음,"또렷하고 잘리지 않음. A만 놓침, 들어서 확인 필요"
+2_A만틀림/off__A-up__B-off__c50225fa_nohash_3.wav,speech_commands_v0.02/off/c50225fa_nohash_3.wav,off,command,off,up,off,0.9831,2_A만틀림,,소리가 닮음,또렷. off와 up은 모음이 비슷
+3_둘다틀림/off__A-up__B-up__c6ee87a7_nohash_0.wav,speech_commands_v0.02/off/c6ee87a7_nohash_0.wav,off,command,off,up,up,0.9976,3_둘다틀림,,,
+1_B만틀림/off__A-off__B-up__c6ee87a7_nohash_1.wav,speech_commands_v0.02/off/c6ee87a7_nohash_1.wav,off,command,off,off,up,0.8065,1_B만틀림,,,
+1_B만틀림/off__A-off__B-up__c6ee87a7_nohash_2.wav,speech_commands_v0.02/off/c6ee87a7_nohash_2.wav,off,command,off,off,up,0.8135,1_B만틀림,,,
+3_둘다틀림/off__A-up__B-up__c6ee87a7_nohash_3.wav,speech_commands_v0.02/off/c6ee87a7_nohash_3.wav,off,command,off,up,up,0.8802,3_둘다틀림,,소리가 닮음,또렷. off와 up은 모음이 비슷(A·B 모두 up)
+3_둘다틀림/off__A-up__B-up__c842b5e4_nohash_0.wav,speech_commands_v0.02/off/c842b5e4_nohash_0.wav,off,command,off,up,up,0.5531,3_둘다틀림,,소리가 닮음,또렷(SNR 70 dB). off와 up은 모음이 비슷(A·B 모두 up)
+1_B만틀림/off__A-off__B-up__dd086776_nohash_0.wav,speech_commands_v0.02/off/dd086776_nohash_0.wav,off,command,off,off,up,0.5334,1_B만틀림,,,
+1_B만틀림/off__A-off__B-on__dd086776_nohash_1.wav,speech_commands_v0.02/off/dd086776_nohash_1.wav,off,command,off,off,on,0.7612,1_B만틀림,,,
+2_A만틀림/off__A-up__B-off__e11fbc6e_nohash_3.wav,speech_commands_v0.02/off/e11fbc6e_nohash_3.wav,off,command,off,up,off,0.9652,2_A만틀림,,소리가 닮음,또렷. off와 up은 모음이 비슷
+1_B만틀림/off__A-off__B-other__fa52ddf6_nohash_1.wav,speech_commands_v0.02/off/fa52ddf6_nohash_1.wav,off,command,off,off,other,0.9947,1_B만틀림,예,,
+1_B만틀림/off__A-off__B-on__fc6b15ea_nohash_0.wav,speech_commands_v0.02/off/fc6b15ea_nohash_0.wav,off,command,off,off,on,0.6295,1_B만틀림,,,
+1_B만틀림/on__A-on__B-other__30276d03_nohash_1.wav,speech_commands_v0.02/on/30276d03_nohash_1.wav,on,command,on,on,other,0.9433,1_B만틀림,예,,
+3_둘다틀림/on__A-up__B-other__30f6e665_nohash_0.wav,speech_commands_v0.02/on/30f6e665_nohash_0.wav,on,command,on,up,other,0.6125,3_둘다틀림,예,말이 잘림,"0.60초짜리 파일, 말이 끝에서 잘림"
+3_둘다틀림/on__A-other__B-other__3ca784ec_nohash_0.wav,speech_commands_v0.02/on/3ca784ec_nohash_0.wav,on,command,on,other,other,0.5378,3_둘다틀림,예,,
+3_둘다틀림/on__A-other__B-other__4340d369_nohash_0.wav,speech_commands_v0.02/on/4340d369_nohash_0.wav,on,command,on,other,other,0.454,3_둘다틀림,예,,
+3_둘다틀림/on__A-other__B-other__55feffd5_nohash_0.wav,speech_commands_v0.02/on/55feffd5_nohash_0.wav,on,command,on,other,other,0.6214,3_둘다틀림,예,소리가 작거나 잡음이 큼,화자 55feffd5: 말소리 없이 잡음만(SNR 0 dB)
+1_B만틀림/on__A-on__B-off__55feffd5_nohash_1.wav,speech_commands_v0.02/on/55feffd5_nohash_1.wav,on,command,on,on,off,0.7272,1_B만틀림,,,
+1_B만틀림/on__A-on__B-up__55feffd5_nohash_2.wav,speech_commands_v0.02/on/55feffd5_nohash_2.wav,on,command,on,on,up,0.6183,1_B만틀림,,말이 잘림,잡음 뒤 0.75초에 말이 나와 파일 끝에서 잘림
+1_B만틀림/on__A-on__B-go__591d32f3_nohash_1.wav,speech_commands_v0.02/on/591d32f3_nohash_1.wav,on,command,on,on,go,0.4844,1_B만틀림,,,
+3_둘다틀림/on__A-other__B-other__5b32733e_nohash_0.wav,speech_commands_v0.02/on/5b32733e_nohash_0.wav,on,command,on,other,other,0.7082,3_둘다틀림,예,,
+3_둘다틀림/on__A-other__B-other__7464b22e_nohash_0.wav,speech_commands_v0.02/on/7464b22e_nohash_0.wav,on,command,on,other,other,0.3839,3_둘다틀림,예,,
+3_둘다틀림/on__A-other__B-other__7622d95b_nohash_0.wav,speech_commands_v0.02/on/7622d95b_nohash_0.wav,on,command,on,other,other,0.7572,3_둘다틀림,예,소리가 작거나 잡음이 큼,화자 7622d95b: 말소리 없이 잡음만(SNR 0 dB)
+1_B만틀림/on__A-on__B-up__794cdfc5_nohash_0.wav,speech_commands_v0.02/on/794cdfc5_nohash_0.wav,on,command,on,on,up,0.5906,1_B만틀림,,,
+1_B만틀림/on__A-on__B-other__8a90cf67_nohash_1.wav,speech_commands_v0.02/on/8a90cf67_nohash_1.wav,on,command,on,on,other,0.4373,1_B만틀림,예,,
+2_A만틀림/on__A-up__B-on__b5eb4f9b_nohash_2.wav,speech_commands_v0.02/on/b5eb4f9b_nohash_2.wav,on,command,on,up,on,0.5495,2_A만틀림,,말이 잘림,"0.74초짜리 파일, 말이 끝에서 잘림"
+1_B만틀림/on__A-on__B-other__c6ee87a7_nohash_0.wav,speech_commands_v0.02/on/c6ee87a7_nohash_0.wav,on,command,on,on,other,0.5412,1_B만틀림,예,,
+3_둘다틀림/on__A-other__B-other__ce0cb033_nohash_1.wav,speech_commands_v0.02/on/ce0cb033_nohash_1.wav,on,command,on,other,other,0.5885,3_둘다틀림,예,,
+1_B만틀림/on__A-on__B-off__dca2797e_nohash_2.wav,speech_commands_v0.02/on/dca2797e_nohash_2.wav,on,command,on,on,off,0.7891,1_B만틀림,,,
+1_B만틀림/on__A-on__B-off__dca2797e_nohash_3.wav,speech_commands_v0.02/on/dca2797e_nohash_3.wav,on,command,on,on,off,0.9858,1_B만틀림,,,
+3_둘다틀림/on__A-other__B-other__f603e3f9_nohash_0.wav,speech_commands_v0.02/on/f603e3f9_nohash_0.wav,on,command,on,other,other,0.5563,3_둘다틀림,예,,
+2_A만틀림/on__A-other__B-on__ff2b842e_nohash_1.wav,speech_commands_v0.02/on/ff2b842e_nohash_1.wav,on,command,on,other,on,0.5415,2_A만틀림,,모르겠음,또렷. 0.9초에 다른 소리가 더 있음. 들어서 확인 필요
+2_A만틀림/on__A-up__B-on__ff2b842e_nohash_3.wav,speech_commands_v0.02/on/ff2b842e_nohash_3.wav,on,command,on,up,on,0.9093,2_A만틀림,,,
+1_B만틀림/right__A-right__B-other__1a73dcd1_nohash_0.wav,speech_commands_v0.02/right/1a73dcd1_nohash_0.wav,right,command,right,right,other,0.9295,1_B만틀림,예,,
+1_B만틀림/right__A-right__B-other__3c4aa5ef_nohash_1.wav,speech_commands_v0.02/right/3c4aa5ef_nohash_1.wav,right,command,right,right,other,0.6526,1_B만틀림,예,,
+3_둘다틀림/right__A-other__B-other__79b37d3a_nohash_1.wav,speech_commands_v0.02/right/79b37d3a_nohash_1.wav,right,command,right,other,other,0.5497,3_둘다틀림,예,,
+1_B만틀림/right__A-right__B-other__7c1d8533_nohash_0.wav,speech_commands_v0.02/right/7c1d8533_nohash_0.wav,right,command,right,right,other,0.8702,1_B만틀림,예,,
+1_B만틀림/right__A-right__B-other__7c1d8533_nohash_1.wav,speech_commands_v0.02/right/7c1d8533_nohash_1.wav,right,command,right,right,other,0.6174,1_B만틀림,예,모르겠음,또렷하고 잘리지 않음(SNR 55 dB). 들어서 확인 필요
+1_B만틀림/right__A-right__B-other__7c1d8533_nohash_2.wav,speech_commands_v0.02/right/7c1d8533_nohash_2.wav,right,command,right,right,other,0.8558,1_B만틀림,예,,
+1_B만틀림/right__A-right__B-other__827421c4_nohash_0.wav,speech_commands_v0.02/right/827421c4_nohash_0.wav,right,command,right,right,other,0.4743,1_B만틀림,예,,
+3_둘다틀림/right__A-other__B-yes__8a90cf67_nohash_2.wav,speech_commands_v0.02/right/8a90cf67_nohash_2.wav,right,command,right,other,yes,0.6969,3_둘다틀림,,소리가 작거나 잡음이 큼,화자 8a90cf67: 전 대역 큰 잡음(SNR 10 dB)
+2_A만틀림/right__A-left__B-right__b5eb4f9b_nohash_0.wav,speech_commands_v0.02/right/b5eb4f9b_nohash_0.wav,right,command,right,left,right,0.7297,2_A만틀림,,,
+3_둘다틀림/right__A-other__B-other__c0e3ff37_nohash_0.wav,speech_commands_v0.02/right/c0e3ff37_nohash_0.wav,right,command,right,other,other,0.8253,3_둘다틀림,예,말이 잘림,"0.56초짜리 파일, 말이 끝에서 잘림"
+3_둘다틀림/right__A-other__B-other__e718c302_nohash_0.wav,speech_commands_v0.02/right/e718c302_nohash_0.wav,right,command,right,other,other,0.84,3_둘다틀림,예,말이 잘림,앞쪽 다른 소리 뒤 0.6초에 시작한 말이 끝에서 잘림
+3_둘다틀림/right__A-other__B-other__f603e3f9_nohash_0.wav,speech_commands_v0.02/right/f603e3f9_nohash_0.wav,right,command,right,other,other,0.655,3_둘다틀림,예,,
+3_둘다틀림/right__A-other__B-left__f6a380e7_nohash_1.wav,speech_commands_v0.02/right/f6a380e7_nohash_1.wav,right,command,right,other,left,0.3896,3_둘다틀림,,,
+1_B만틀림/right__A-right__B-other__fde2dee7_nohash_0.wav,speech_commands_v0.02/right/fde2dee7_nohash_0.wav,right,command,right,right,other,0.6231,1_B만틀림,예,,
+3_둘다틀림/stop__A-other__B-other__1a73dcd1_nohash_0.wav,speech_commands_v0.02/stop/1a73dcd1_nohash_0.wav,stop,command,stop,other,other,0.6997,3_둘다틀림,예,,
+1_B만틀림/stop__A-stop__B-other__264f471d_nohash_2.wav,speech_commands_v0.02/stop/264f471d_nohash_2.wav,stop,command,stop,stop,other,0.6688,1_B만틀림,예,,
+1_B만틀림/stop__A-stop__B-up__541120c7_nohash_0.wav,speech_commands_v0.02/stop/541120c7_nohash_0.wav,stop,command,stop,stop,up,0.7764,1_B만틀림,,,
+3_둘다틀림/stop__A-other__B-other__5b32733e_nohash_0.wav,speech_commands_v0.02/stop/5b32733e_nohash_0.wav,stop,command,stop,other,other,0.921,3_둘다틀림,예,,
+3_둘다틀림/stop__A-up__B-up__5fadb538_nohash_0.wav,speech_commands_v0.02/stop/5fadb538_nohash_0.wav,stop,command,stop,up,up,0.9981,3_둘다틀림,,,
+1_B만틀림/stop__A-stop__B-up__5fadb538_nohash_2.wav,speech_commands_v0.02/stop/5fadb538_nohash_2.wav,stop,command,stop,stop,up,0.8611,1_B만틀림,,소리가 닮음,또렷. stop의 st가 약하면 up과 끝소리(p)가 같음
+1_B만틀림/stop__A-stop__B-off__5fadb538_nohash_3.wav,speech_commands_v0.02/stop/5fadb538_nohash_3.wav,stop,command,stop,stop,off,0.592,1_B만틀림,,,
+1_B만틀림/stop__A-stop__B-off__5fadb538_nohash_4.wav,speech_commands_v0.02/stop/5fadb538_nohash_4.wav,stop,command,stop,stop,off,0.725,1_B만틀림,,,
+1_B만틀림/stop__A-stop__B-down__6c88cf25_nohash_0.wav,speech_commands_v0.02/stop/6c88cf25_nohash_0.wav,stop,command,stop,stop,down,0.5789,1_B만틀림,,말이 잘림,"0.77초짜리 파일, 말이 끝에서 잘림"
+3_둘다틀림/stop__A-other__B-other__7464b22e_nohash_0.wav,speech_commands_v0.02/stop/7464b22e_nohash_0.wav,stop,command,stop,other,other,0.8788,3_둘다틀림,예,,
+3_둘다틀림/stop__A-other__B-other__7622d95b_nohash_0.wav,speech_commands_v0.02/stop/7622d95b_nohash_0.wav,stop,command,stop,other,other,0.6268,3_둘다틀림,예,소리가 작거나 잡음이 큼,화자 7622d95b: 말소리 없이 잡음만(SNR 0 dB)
+1_B만틀림/stop__A-stop__B-other__88f8a99c_nohash_0.wav,speech_commands_v0.02/stop/88f8a99c_nohash_0.wav,stop,command,stop,stop,other,0.5974,1_B만틀림,예,,
+1_B만틀림/stop__A-stop__B-other__8a90cf67_nohash_0.wav,speech_commands_v0.02/stop/8a90cf67_nohash_0.wav,stop,command,stop,stop,other,0.9557,1_B만틀림,예,,
+1_B만틀림/stop__A-stop__B-other__cc8b3228_nohash_3.wav,speech_commands_v0.02/stop/cc8b3228_nohash_3.wav,stop,command,stop,stop,other,0.4793,1_B만틀림,예,,
+1_B만틀림/up__A-up__B-off__10f2bb12_nohash_0.wav,speech_commands_v0.02/up/10f2bb12_nohash_0.wav,up,command,up,up,off,0.9594,1_B만틀림,,,
+3_둘다틀림/up__A-off__B-off__10f2bb12_nohash_1.wav,speech_commands_v0.02/up/10f2bb12_nohash_1.wav,up,command,up,off,off,0.7171,3_둘다틀림,,,
+2_A만틀림/up__A-stop__B-up__171edea9_nohash_0.wav,speech_commands_v0.02/up/171edea9_nohash_0.wav,up,command,up,stop,up,0.8252,2_A만틀림,,,
+1_B만틀림/up__A-up__B-off__171edea9_nohash_4.wav,speech_commands_v0.02/up/171edea9_nohash_4.wav,up,command,up,up,off,0.8761,1_B만틀림,,,
+1_B만틀림/up__A-up__B-other__264f471d_nohash_0.wav,speech_commands_v0.02/up/264f471d_nohash_0.wav,up,command,up,up,other,0.526,1_B만틀림,예,,
+3_둘다틀림/up__A-other__B-other__264f471d_nohash_1.wav,speech_commands_v0.02/up/264f471d_nohash_1.wav,up,command,up,other,other,0.9614,3_둘다틀림,예,,
+2_A만틀림/up__A-other__B-up__30276d03_nohash_2.wav,speech_commands_v0.02/up/30276d03_nohash_2.wav,up,command,up,other,up,0.5702,2_A만틀림,,소리가 작거나 잡음이 큼,말소리 앞뒤로 다른 소리가 많음(SNR 20 dB)
+1_B만틀림/up__A-up__B-other__30276d03_nohash_3.wav,speech_commands_v0.02/up/30276d03_nohash_3.wav,up,command,up,up,other,0.9087,1_B만틀림,예,,
+3_둘다틀림/up__A-other__B-other__30f6e665_nohash_0.wav,speech_commands_v0.02/up/30f6e665_nohash_0.wav,up,command,up,other,other,0.8819,3_둘다틀림,예,말이 잘림,"0.90초짜리 파일, 말이 끝에서 잘림"
+1_B만틀림/up__A-up__B-off__3c4aa5ef_nohash_1.wav,speech_commands_v0.02/up/3c4aa5ef_nohash_1.wav,up,command,up,up,off,0.6002,1_B만틀림,,,
+1_B만틀림/up__A-up__B-other__3de53d23_nohash_0.wav,speech_commands_v0.02/up/3de53d23_nohash_0.wav,up,command,up,up,other,0.6836,1_B만틀림,예,말이 잘림,"0.90초짜리 파일, 말이 끝에서 잘림"
+1_B만틀림/up__A-up__B-on__5b32733e_nohash_0.wav,speech_commands_v0.02/up/5b32733e_nohash_0.wav,up,command,up,up,on,0.333,1_B만틀림,,,
+1_B만틀림/up__A-up__B-other__6c0f6493_nohash_1.wav,speech_commands_v0.02/up/6c0f6493_nohash_1.wav,up,command,up,up,other,0.5522,1_B만틀림,예,,
+3_둘다틀림/up__A-off__B-other__8a90cf67_nohash_0.wav,speech_commands_v0.02/up/8a90cf67_nohash_0.wav,up,command,up,off,other,0.3423,3_둘다틀림,예,,
+2_A만틀림/up__A-off__B-up__8a90cf67_nohash_1.wav,speech_commands_v0.02/up/8a90cf67_nohash_1.wav,up,command,up,off,up,0.5186,2_A만틀림,,,
+3_둘다틀림/up__A-off__B-other__8a90cf67_nohash_2.wav,speech_commands_v0.02/up/8a90cf67_nohash_2.wav,up,command,up,off,other,0.4093,3_둘다틀림,예,,
+1_B만틀림/up__A-up__B-other__90804775_nohash_0.wav,speech_commands_v0.02/up/90804775_nohash_0.wav,up,command,up,up,other,0.9111,1_B만틀림,예,,
+2_A만틀림/up__A-other__B-up__9d32f10a_nohash_1.wav,speech_commands_v0.02/up/9d32f10a_nohash_1.wav,up,command,up,other,up,0.8348,2_A만틀림,,,
+1_B만틀림/up__A-up__B-off__b41a92a3_nohash_0.wav,speech_commands_v0.02/up/b41a92a3_nohash_0.wav,up,command,up,up,off,0.6063,1_B만틀림,,,
+3_둘다틀림/up__A-other__B-go__c0e3ff37_nohash_0.wav,speech_commands_v0.02/up/c0e3ff37_nohash_0.wav,up,command,up,other,go,0.4122,3_둘다틀림,,,
+3_둘다틀림/up__A-left__B-other__cc8b3228_nohash_1.wav,speech_commands_v0.02/up/cc8b3228_nohash_1.wav,up,command,up,left,other,0.5105,3_둘다틀림,예,,
+1_B만틀림/up__A-up__B-other__cc8b3228_nohash_2.wav,speech_commands_v0.02/up/cc8b3228_nohash_2.wav,up,command,up,up,other,0.5448,1_B만틀림,예,,
+3_둘다틀림/up__A-other__B-other__e718c302_nohash_0.wav,speech_commands_v0.02/up/e718c302_nohash_0.wav,up,command,up,other,other,0.9997,3_둘다틀림,예,,
+1_B만틀림/up__A-up__B-left__e71a9381_nohash_0.wav,speech_commands_v0.02/up/e71a9381_nohash_0.wav,up,command,up,up,left,0.7364,1_B만틀림,,,
+1_B만틀림/up__A-up__B-off__fa52ddf6_nohash_1.wav,speech_commands_v0.02/up/fa52ddf6_nohash_1.wav,up,command,up,up,off,0.6442,1_B만틀림,,,
+2_A만틀림/up__A-right__B-up__fa52ddf6_nohash_4.wav,speech_commands_v0.02/up/fa52ddf6_nohash_4.wav,up,command,up,right,up,0.4405,2_A만틀림,,소리가 작거나 잡음이 큼,"0~0.6초에 넓은 대역 잡음(숨소리 등), SNR 27 dB"
+1_B만틀림/up__A-up__B-off__ff2b842e_nohash_3.wav,speech_commands_v0.02/up/ff2b842e_nohash_3.wav,up,command,up,up,off,0.8148,1_B만틀림,,,
+3_둘다틀림/yes__A-other__B-other__1a73dcd1_nohash_0.wav,speech_commands_v0.02/yes/1a73dcd1_nohash_0.wav,yes,command,yes,other,other,0.7558,3_둘다틀림,예,,
+3_둘다틀림/yes__A-other__B-other__2eff6fb9_nohash_0.wav,speech_commands_v0.02/yes/2eff6fb9_nohash_0.wav,yes,command,yes,other,other,0.751,3_둘다틀림,예,소리가 작거나 잡음이 큼,말소리 없이 잡음만(SNR 0 dB)
+3_둘다틀림/yes__A-no__B-go__30276d03_nohash_1.wav,speech_commands_v0.02/yes/30276d03_nohash_1.wav,yes,command,yes,no,go,0.6879,3_둘다틀림,,,
+3_둘다틀림/yes__A-down__B-other__30276d03_nohash_3.wav,speech_commands_v0.02/yes/30276d03_nohash_3.wav,yes,command,yes,down,other,0.9957,3_둘다틀림,예,,
+3_둘다틀림/yes__A-other__B-other__9ef5db3c_nohash_0.wav,speech_commands_v0.02/yes/9ef5db3c_nohash_0.wav,yes,command,yes,other,other,0.756,3_둘다틀림,예,말이 잘림,"0.81초짜리 파일, 말이 끝에서 잘림"
+1_B만틀림/yes__A-yes__B-other__c0e3ff37_nohash_0.wav,speech_commands_v0.02/yes/c0e3ff37_nohash_0.wav,yes,command,yes,yes,other,0.9567,1_B만틀림,예,말이 잘림,"0.56초짜리 파일, yes의 s가 끝에서 잘림"
+1_B만틀림/bed__A-other__B-up__171edea9_nohash_0.wav,speech_commands_v0.02/bed/171edea9_nohash_0.wav,bed,seen_other,other,other,up,0.523,1_B만틀림,,,
+2_A만틀림/bed__A-down__B-other__2c727642_nohash_1.wav,speech_commands_v0.02/bed/2c727642_nohash_1.wav,bed,seen_other,other,down,other,0.917,2_A만틀림,,소리가 작거나 잡음이 큼,잡음이 크고 말소리가 약함(SNR 14 dB)
+1_B만틀림/bed__A-other__B-right__44c201dd_nohash_0.wav,speech_commands_v0.02/bed/44c201dd_nohash_0.wav,bed,seen_other,other,other,right,0.7346,1_B만틀림,,,
+1_B만틀림/bed__A-other__B-left__5fadb538_nohash_0.wav,speech_commands_v0.02/bed/5fadb538_nohash_0.wav,bed,seen_other,other,other,left,0.5917,1_B만틀림,,,
+1_B만틀림/bird__A-other__B-yes__a09f3d15_nohash_0.wav,speech_commands_v0.02/bird/a09f3d15_nohash_0.wav,bird,seen_other,other,other,yes,0.944,1_B만틀림,,,
+1_B만틀림/cat__A-other__B-right__30276d03_nohash_0.wav,speech_commands_v0.02/cat/30276d03_nohash_0.wav,cat,seen_other,other,other,right,0.5433,1_B만틀림,,,
+1_B만틀림/cat__A-other__B-up__541120c7_nohash_1.wav,speech_commands_v0.02/cat/541120c7_nohash_1.wav,cat,seen_other,other,other,up,0.6737,1_B만틀림,,,
+2_A만틀림/cat__A-yes__B-other__56eb74ae_nohash_0.wav,speech_commands_v0.02/cat/56eb74ae_nohash_0.wav,cat,seen_other,other,yes,other,0.9873,2_A만틀림,,소리가 닮음,또렷. cat과 yes는 모음이 비슷
+1_B만틀림/cat__A-other__B-yes__86478fab_nohash_0.wav,speech_commands_v0.02/cat/86478fab_nohash_0.wav,cat,seen_other,other,other,yes,0.6385,1_B만틀림,,,
+2_A만틀림/cat__A-go__B-other__d3831f6a_nohash_0.wav,speech_commands_v0.02/cat/d3831f6a_nohash_0.wav,cat,seen_other,other,go,other,0.9695,2_A만틀림,,소리가 닮음,또렷. cat과 go는 첫소리(k/g)가 비슷
+1_B만틀림/dog__A-other__B-down__0ea9c8ce_nohash_0.wav,speech_commands_v0.02/dog/0ea9c8ce_nohash_0.wav,dog,seen_other,other,other,down,0.5685,1_B만틀림,,,
+1_B만틀림/dog__A-other__B-stop__171edea9_nohash_0.wav,speech_commands_v0.02/dog/171edea9_nohash_0.wav,dog,seen_other,other,other,stop,0.5972,1_B만틀림,,,
+1_B만틀림/dog__A-other__B-down__2a89ad5c_nohash_0.wav,speech_commands_v0.02/dog/2a89ad5c_nohash_0.wav,dog,seen_other,other,other,down,0.6454,1_B만틀림,,소리가 닮음,dog와 down은 첫소리 d와 모음이 비슷(배경 잡음도 있음)
+2_A만틀림/dog__A-down__B-other__2c727642_nohash_0.wav,speech_commands_v0.02/dog/2c727642_nohash_0.wav,dog,seen_other,other,down,other,0.7327,2_A만틀림,,,
+1_B만틀림/dog__A-other__B-go__2ce7534c_nohash_0.wav,speech_commands_v0.02/dog/2ce7534c_nohash_0.wav,dog,seen_other,other,other,go,0.5976,1_B만틀림,,,
+1_B만틀림/dog__A-other__B-go__368bedd4_nohash_0.wav,speech_commands_v0.02/dog/368bedd4_nohash_0.wav,dog,seen_other,other,other,go,0.5058,1_B만틀림,,,
+2_A만틀림/dog__A-down__B-other__45692b02_nohash_0.wav,speech_commands_v0.02/dog/45692b02_nohash_0.wav,dog,seen_other,other,down,other,0.9736,2_A만틀림,,,
+2_A만틀림/dog__A-down__B-other__591d32f3_nohash_0.wav,speech_commands_v0.02/dog/591d32f3_nohash_0.wav,dog,seen_other,other,down,other,0.9255,2_A만틀림,,소리가 닮음,작지만 또렷. dog와 down은 첫소리 d와 모음이 비슷
+1_B만틀림/dog__A-other__B-down__591d32f3_nohash_1.wav,speech_commands_v0.02/dog/591d32f3_nohash_1.wav,dog,seen_other,other,other,down,0.888,1_B만틀림,,,
+1_B만틀림/dog__A-other__B-stop__605ed0ff_nohash_0.wav,speech_commands_v0.02/dog/605ed0ff_nohash_0.wav,dog,seen_other,other,other,stop,0.7909,1_B만틀림,,,
+1_B만틀림/dog__A-other__B-go__7195ffa6_nohash_0.wav,speech_commands_v0.02/dog/7195ffa6_nohash_0.wav,dog,seen_other,other,other,go,0.6911,1_B만틀림,,,
+1_B만틀림/dog__A-other__B-down__73f20b00_nohash_0.wav,speech_commands_v0.02/dog/73f20b00_nohash_0.wav,dog,seen_other,other,other,down,0.5354,1_B만틀림,,,
+2_A만틀림/dog__A-down__B-other__794cdfc5_nohash_1.wav,speech_commands_v0.02/dog/794cdfc5_nohash_1.wav,dog,seen_other,other,down,other,0.696,2_A만틀림,,,
+1_B만틀림/dog__A-other__B-no__8a5acefd_nohash_0.wav,speech_commands_v0.02/dog/8a5acefd_nohash_0.wav,dog,seen_other,other,other,no,0.7917,1_B만틀림,,,
+2_A만틀림/dog__A-off__B-other__9d32f10a_nohash_1.wav,speech_commands_v0.02/dog/9d32f10a_nohash_1.wav,dog,seen_other,other,off,other,0.9997,2_A만틀림,,,
+1_B만틀림/dog__A-other__B-go__ad63d93c_nohash_0.wav,speech_commands_v0.02/dog/ad63d93c_nohash_0.wav,dog,seen_other,other,other,go,0.5515,1_B만틀림,,,
+1_B만틀림/dog__A-other__B-down__b487da60_nohash_0.wav,speech_commands_v0.02/dog/b487da60_nohash_0.wav,dog,seen_other,other,other,down,0.3698,1_B만틀림,,소리가 닮음,또렷. dog와 down은 첫소리 d와 모음이 비슷
+1_B만틀림/dog__A-other__B-down__c6ee87a7_nohash_0.wav,speech_commands_v0.02/dog/c6ee87a7_nohash_0.wav,dog,seen_other,other,other,down,0.6189,1_B만틀림,,소리가 닮음,또렷. dog와 down은 첫소리 d와 모음이 비슷
+1_B만틀림/dog__A-other__B-no__c90c0105_nohash_0.wav,speech_commands_v0.02/dog/c90c0105_nohash_0.wav,dog,seen_other,other,other,no,0.9355,1_B만틀림,,,
+1_B만틀림/dog__A-other__B-go__d1526c4e_nohash_0.wav,speech_commands_v0.02/dog/d1526c4e_nohash_0.wav,dog,seen_other,other,other,go,0.6808,1_B만틀림,,,
+2_A만틀림/dog__A-on__B-other__d57febf0_nohash_0.wav,speech_commands_v0.02/dog/d57febf0_nohash_0.wav,dog,seen_other,other,on,other,0.9947,2_A만틀림,,,
+1_B만틀림/dog__A-other__B-down__dd086776_nohash_1.wav,speech_commands_v0.02/dog/dd086776_nohash_1.wav,dog,seen_other,other,other,down,0.8475,1_B만틀림,,,
+1_B만틀림/dog__A-other__B-down__e71a9381_nohash_0.wav,speech_commands_v0.02/dog/e71a9381_nohash_0.wav,dog,seen_other,other,other,down,0.5754,1_B만틀림,,,
+1_B만틀림/dog__A-other__B-down__f84762e5_nohash_0.wav,speech_commands_v0.02/dog/f84762e5_nohash_0.wav,dog,seen_other,other,other,down,0.9469,1_B만틀림,,소리가 닮음,또렷(SNR 54 dB). dog와 down은 첫소리 d와 모음이 비슷(B 확신도 0.95)
+2_A만틀림/eight__A-on__B-other__5fadb538_nohash_3.wav,speech_commands_v0.02/eight/5fadb538_nohash_3.wav,eight,seen_other,other,on,other,0.9718,2_A만틀림,,모르겠음,"또렷하고 잘리지 않음. eight와 on은 닮지 않음, 들어서 확인 필요"
+1_B만틀림/eight__A-other__B-right__7ca023e2_nohash_0.wav,speech_commands_v0.02/eight/7ca023e2_nohash_0.wav,eight,seen_other,other,other,right,0.617,1_B만틀림,,,
+1_B만틀림/eight__A-other__B-stop__e718c302_nohash_0.wav,speech_commands_v0.02/eight/e718c302_nohash_0.wav,eight,seen_other,other,other,stop,0.8645,1_B만틀림,,말이 잘림,앞쪽 잡음 뒤 0.65초에 시작한 말이 끝에서 잘림
+1_B만틀림/five__A-other__B-on__1bc45db9_nohash_0.wav,speech_commands_v0.02/five/1bc45db9_nohash_0.wav,five,seen_other,other,other,on,0.6775,1_B만틀림,,,
+1_B만틀림/five__A-other__B-right__30276d03_nohash_3.wav,speech_commands_v0.02/five/30276d03_nohash_3.wav,five,seen_other,other,other,right,0.7463,1_B만틀림,,,
+1_B만틀림/five__A-other__B-right__30276d03_nohash_4.wav,speech_commands_v0.02/five/30276d03_nohash_4.wav,five,seen_other,other,other,right,0.7734,1_B만틀림,,,
+1_B만틀림/five__A-other__B-stop__45692b02_nohash_4.wav,speech_commands_v0.02/five/45692b02_nohash_4.wav,five,seen_other,other,other,stop,0.4635,1_B만틀림,,,
+1_B만틀림/five__A-other__B-right__56eb74ae_nohash_3.wav,speech_commands_v0.02/five/56eb74ae_nohash_3.wav,five,seen_other,other,other,right,0.9366,1_B만틀림,,,
+1_B만틀림/five__A-other__B-right__5fadb538_nohash_0.wav,speech_commands_v0.02/five/5fadb538_nohash_0.wav,five,seen_other,other,other,right,0.5978,1_B만틀림,,,
+3_둘다틀림/five__A-up__B-up__6d0ad764_nohash_1.wav,speech_commands_v0.02/five/6d0ad764_nohash_1.wav,five,seen_other,other,up,up,0.7231,3_둘다틀림,,,
+1_B만틀림/five__A-other__B-on__ff2b842e_nohash_0.wav,speech_commands_v0.02/five/ff2b842e_nohash_0.wav,five,seen_other,other,other,on,0.5133,1_B만틀림,,,
+1_B만틀림/five__A-other__B-on__ff2b842e_nohash_1.wav,speech_commands_v0.02/five/ff2b842e_nohash_1.wav,five,seen_other,other,other,on,0.9303,1_B만틀림,,,
+1_B만틀림/four__A-other__B-go__30f6e665_nohash_0.wav,speech_commands_v0.02/four/30f6e665_nohash_0.wav,four,seen_other,other,other,go,0.7568,1_B만틀림,,말이 잘림,"0.64초짜리 파일, 말이 끝에서 잘림"
+1_B만틀림/four__A-other__B-on__5fadb538_nohash_0.wav,speech_commands_v0.02/four/5fadb538_nohash_0.wav,four,seen_other,other,other,on,0.6386,1_B만틀림,,,
+1_B만틀림/four__A-other__B-off__5fadb538_nohash_1.wav,speech_commands_v0.02/four/5fadb538_nohash_1.wav,four,seen_other,other,other,off,0.8669,1_B만틀림,,,
+3_둘다틀림/four__A-off__B-off__5fadb538_nohash_2.wav,speech_commands_v0.02/four/5fadb538_nohash_2.wav,four,seen_other,other,off,off,0.6088,3_둘다틀림,,소리가 닮음,또렷(SNR 73 dB). four와 off는 f소리와 모음이 비슷(A·B 모두 off)
+3_둘다틀림/four__A-on__B-off__5fadb538_nohash_3.wav,speech_commands_v0.02/four/5fadb538_nohash_3.wav,four,seen_other,other,on,off,0.7137,3_둘다틀림,,,
+1_B만틀림/four__A-other__B-off__7c1d8533_nohash_0.wav,speech_commands_v0.02/four/7c1d8533_nohash_0.wav,four,seen_other,other,other,off,0.4102,1_B만틀림,,,
+2_A만틀림/four__A-off__B-other__cc8b3228_nohash_0.wav,speech_commands_v0.02/four/cc8b3228_nohash_0.wav,four,seen_other,other,off,other,0.791,2_A만틀림,,,
+2_A만틀림/happy__A-on__B-other__07de53d3_nohash_0.wav,speech_commands_v0.02/happy/07de53d3_nohash_0.wav,happy,seen_other,other,on,other,0.4266,2_A만틀림,,,
+3_둘다틀림/happy__A-up__B-up__07de53d3_nohash_1.wav,speech_commands_v0.02/happy/07de53d3_nohash_1.wav,happy,seen_other,other,up,up,0.7418,3_둘다틀림,,말이 잘림,"0.75초에 시작한 말이 끝에서 잘려 hap만 들림, up과 비슷"
+1_B만틀림/happy__A-other__B-up__24cab2cb_nohash_0.wav,speech_commands_v0.02/happy/24cab2cb_nohash_0.wav,happy,seen_other,other,other,up,0.8693,1_B만틀림,,소리가 닮음,또렷. happy와 up은 모음과 p소리가 비슷
+1_B만틀림/happy__A-other__B-up__50f55535_nohash_0.wav,speech_commands_v0.02/happy/50f55535_nohash_0.wav,happy,seen_other,other,other,up,0.564,1_B만틀림,,,
+3_둘다틀림/happy__A-up__B-up__79b37d3a_nohash_0.wav,speech_commands_v0.02/happy/79b37d3a_nohash_0.wav,happy,seen_other,other,up,up,0.6009,3_둘다틀림,,,
+2_A만틀림/happy__A-up__B-other__e11fbc6e_nohash_0.wav,speech_commands_v0.02/happy/e11fbc6e_nohash_0.wav,happy,seen_other,other,up,other,0.785,2_A만틀림,,소리가 닮음,happy와 up은 모음과 p소리가 비슷(배경 잡음 있음)
+3_둘다틀림/house__A-on__B-on__07de53d3_nohash_0.wav,speech_commands_v0.02/house/07de53d3_nohash_0.wav,house,seen_other,other,on,on,0.3532,3_둘다틀림,,,
+2_A만틀림/house__A-stop__B-other__30276d03_nohash_0.wav,speech_commands_v0.02/house/30276d03_nohash_0.wav,house,seen_other,other,stop,other,0.9999,2_A만틀림,,,
+3_둘다틀림/house__A-off__B-off__5b32733e_nohash_0.wav,speech_commands_v0.02/house/5b32733e_nohash_0.wav,house,seen_other,other,off,off,0.4529,3_둘다틀림,,,
+1_B만틀림/house__A-other__B-go__5fadb538_nohash_0.wav,speech_commands_v0.02/house/5fadb538_nohash_0.wav,house,seen_other,other,other,go,0.4392,1_B만틀림,,,
+1_B만틀림/house__A-other__B-yes__86478fab_nohash_0.wav,speech_commands_v0.02/house/86478fab_nohash_0.wav,house,seen_other,other,other,yes,0.913,1_B만틀림,,,
+3_둘다틀림/house__A-off__B-off__e11fbc6e_nohash_0.wav,speech_commands_v0.02/house/e11fbc6e_nohash_0.wav,house,seen_other,other,off,off,0.8007,3_둘다틀림,,,
+1_B만틀림/marvin__A-other__B-left__30f6e665_nohash_0.wav,speech_commands_v0.02/marvin/30f6e665_nohash_0.wav,marvin,seen_other,other,other,left,0.6457,1_B만틀림,,,
+1_B만틀림/marvin__A-other__B-yes__8a90cf67_nohash_0.wav,speech_commands_v0.02/marvin/8a90cf67_nohash_0.wav,marvin,seen_other,other,other,yes,0.4867,1_B만틀림,,,
+1_B만틀림/marvin__A-other__B-yes__b5eb4f9b_nohash_0.wav,speech_commands_v0.02/marvin/b5eb4f9b_nohash_0.wav,marvin,seen_other,other,other,yes,0.3549,1_B만틀림,,,
+3_둘다틀림/nine__A-left__B-left__30276d03_nohash_1.wav,speech_commands_v0.02/nine/30276d03_nohash_1.wav,nine,seen_other,other,left,left,0.4575,3_둘다틀림,,,
+1_B만틀림/nine__A-other__B-no__30276d03_nohash_2.wav,speech_commands_v0.02/nine/30276d03_nohash_2.wav,nine,seen_other,other,other,no,0.5726,1_B만틀림,,소리가 닮음,또렷. nine과 no는 첫소리 n이 같음
+1_B만틀림/nine__A-other__B-no__3cc595de_nohash_3.wav,speech_commands_v0.02/nine/3cc595de_nohash_3.wav,nine,seen_other,other,other,no,0.7736,1_B만틀림,,소리가 닮음,또렷. nine과 no는 첫소리 n이 같음
+1_B만틀림/nine__A-other__B-down__56eb74ae_nohash_1.wav,speech_commands_v0.02/nine/56eb74ae_nohash_1.wav,nine,seen_other,other,other,down,0.5601,1_B만틀림,,,
+1_B만틀림/nine__A-other__B-no__5b32733e_nohash_0.wav,speech_commands_v0.02/nine/5b32733e_nohash_0.wav,nine,seen_other,other,other,no,0.5021,1_B만틀림,,,
+1_B만틀림/nine__A-other__B-no__7195ffa6_nohash_0.wav,speech_commands_v0.02/nine/7195ffa6_nohash_0.wav,nine,seen_other,other,other,no,0.7508,1_B만틀림,,,
+2_A만틀림/nine__A-down__B-other__c6ee87a7_nohash_3.wav,speech_commands_v0.02/nine/c6ee87a7_nohash_3.wav,nine,seen_other,other,down,other,0.9899,2_A만틀림,,,
+1_B만틀림/nine__A-other__B-right__fa52ddf6_nohash_0.wav,speech_commands_v0.02/nine/fa52ddf6_nohash_0.wav,nine,seen_other,other,other,right,0.8116,1_B만틀림,,,
+1_B만틀림/nine__A-other__B-right__fa52ddf6_nohash_3.wav,speech_commands_v0.02/nine/fa52ddf6_nohash_3.wav,nine,seen_other,other,other,right,0.9072,1_B만틀림,,,
+1_B만틀림/one__A-other__B-left__30276d03_nohash_3.wav,speech_commands_v0.02/one/30276d03_nohash_3.wav,one,seen_other,other,other,left,0.6337,1_B만틀림,,,
+2_A만틀림/one__A-on__B-other__64e48f55_nohash_3.wav,speech_commands_v0.02/one/64e48f55_nohash_3.wav,one,seen_other,other,on,other,0.9775,2_A만틀림,,,
+1_B만틀림/one__A-other__B-left__7c1d8533_nohash_3.wav,speech_commands_v0.02/one/7c1d8533_nohash_3.wav,one,seen_other,other,other,left,0.5798,1_B만틀림,,,
+2_A만틀림/one__A-yes__B-other__8a90cf67_nohash_2.wav,speech_commands_v0.02/one/8a90cf67_nohash_2.wav,one,seen_other,other,yes,other,0.9911,2_A만틀림,,,
+2_A만틀림/one__A-down__B-other__9ef5db3c_nohash_1.wav,speech_commands_v0.02/one/9ef5db3c_nohash_1.wav,one,seen_other,other,down,other,0.8221,2_A만틀림,,,
+1_B만틀림/one__A-other__B-left__c0e3ff37_nohash_1.wav,speech_commands_v0.02/one/c0e3ff37_nohash_1.wav,one,seen_other,other,other,left,0.6262,1_B만틀림,,,
+1_B만틀림/one__A-other__B-on__fa52ddf6_nohash_2.wav,speech_commands_v0.02/one/fa52ddf6_nohash_2.wav,one,seen_other,other,other,on,0.9605,1_B만틀림,,,
+2_A만틀림/one__A-go__B-other__fa52ddf6_nohash_3.wav,speech_commands_v0.02/one/fa52ddf6_nohash_3.wav,one,seen_other,other,go,other,0.7046,2_A만틀림,,모르겠음,"또렷하고 잘리지 않음. one과 go는 덜 닮음, 들어서 확인 필요"
+1_B만틀림/one__A-other__B-on__ff2b842e_nohash_1.wav,speech_commands_v0.02/one/ff2b842e_nohash_1.wav,one,seen_other,other,other,on,0.6083,1_B만틀림,,,
+1_B만틀림/one__A-other__B-on__ff2b842e_nohash_3.wav,speech_commands_v0.02/one/ff2b842e_nohash_3.wav,one,seen_other,other,other,on,0.9551,1_B만틀림,,,
+1_B만틀림/seven__A-other__B-down__439c84f4_nohash_0.wav,speech_commands_v0.02/seven/439c84f4_nohash_0.wav,seven,seen_other,other,other,down,0.8292,1_B만틀림,,,
+1_B만틀림/seven__A-other__B-down__439c84f4_nohash_3.wav,speech_commands_v0.02/seven/439c84f4_nohash_3.wav,seven,seen_other,other,other,down,0.4135,1_B만틀림,,,
+2_A만틀림/seven__A-stop__B-other__6940f7f3_nohash_2.wav,speech_commands_v0.02/seven/6940f7f3_nohash_2.wav,seven,seen_other,other,stop,other,0.9986,2_A만틀림,,소리가 닮음,또렷. seven과 stop은 첫소리 s가 같음(A 확신도 높음)
+2_A만틀림/sheila__A-down__B-other__f603e3f9_nohash_0.wav,speech_commands_v0.02/sheila/f603e3f9_nohash_0.wav,sheila,seen_other,other,down,other,0.5544,2_A만틀림,,,
+1_B만틀림/six__A-other__B-stop__6a27a9bf_nohash_1.wav,speech_commands_v0.02/six/6a27a9bf_nohash_1.wav,six,seen_other,other,other,stop,0.6909,1_B만틀림,,,
+2_A만틀림/six__A-yes__B-other__79b37d3a_nohash_0.wav,speech_commands_v0.02/six/79b37d3a_nohash_0.wav,six,seen_other,other,yes,other,0.8958,2_A만틀림,,,
+1_B만틀림/six__A-other__B-yes__8a90cf67_nohash_0.wav,speech_commands_v0.02/six/8a90cf67_nohash_0.wav,six,seen_other,other,other,yes,0.876,1_B만틀림,,소리가 작거나 잡음이 큼,화자 8a90cf67: 전 대역 큰 잡음(SNR 12 dB)
+2_A만틀림/tree__A-down__B-other__79b37d3a_nohash_0.wav,speech_commands_v0.02/tree/79b37d3a_nohash_0.wav,tree,seen_other,other,down,other,0.9983,2_A만틀림,,말이 잘림,"0.70초짜리 파일, 잡음 뒤 말이 끝에서 잘림"
+1_B만틀림/two__A-other__B-go__44c201dd_nohash_0.wav,speech_commands_v0.02/two/44c201dd_nohash_0.wav,two,seen_other,other,other,go,0.4979,1_B만틀림,,,
+1_B만틀림/two__A-other__B-no__471a0925_nohash_0.wav,speech_commands_v0.02/two/471a0925_nohash_0.wav,two,seen_other,other,other,no,0.7632,1_B만틀림,,,
+3_둘다틀림/two__A-stop__B-go__5fadb538_nohash_0.wav,speech_commands_v0.02/two/5fadb538_nohash_0.wav,two,seen_other,other,stop,go,0.9915,3_둘다틀림,,소리가 닮음,"또렷(SNR 75 dB). two는 t소리가 stop과, 모음이 go와 비슷"
+3_둘다틀림/two__A-go__B-off__5fadb538_nohash_1.wav,speech_commands_v0.02/two/5fadb538_nohash_1.wav,two,seen_other,other,go,off,0.5167,3_둘다틀림,,,
+1_B만틀림/two__A-other__B-go__5fadb538_nohash_2.wav,speech_commands_v0.02/two/5fadb538_nohash_2.wav,two,seen_other,other,other,go,0.9038,1_B만틀림,,,
+3_둘다틀림/two__A-go__B-off__5fadb538_nohash_3.wav,speech_commands_v0.02/two/5fadb538_nohash_3.wav,two,seen_other,other,go,off,0.4358,3_둘다틀림,,소리가 닮음,또렷. two와 go는 모음이 비슷
+1_B만틀림/two__A-other__B-go__bc196f81_nohash_0.wav,speech_commands_v0.02/two/bc196f81_nohash_0.wav,two,seen_other,other,other,go,0.5889,1_B만틀림,,,
+1_B만틀림/two__A-other__B-go__ef77b778_nohash_4.wav,speech_commands_v0.02/two/ef77b778_nohash_4.wav,two,seen_other,other,other,go,0.5145,1_B만틀림,,,
+2_A만틀림/wow__A-go__B-other__31f01a8d_nohash_0.wav,speech_commands_v0.02/wow/31f01a8d_nohash_0.wav,wow,seen_other,other,go,other,0.5372,2_A만틀림,,소리가 닮음,또렷. wow와 go는 모음이 비슷
+1_B만틀림/wow__A-other__B-left__368bedd4_nohash_0.wav,speech_commands_v0.02/wow/368bedd4_nohash_0.wav,wow,seen_other,other,other,left,0.6491,1_B만틀림,,,
+2_A만틀림/zero__A-yes__B-other__5fadb538_nohash_1.wav,speech_commands_v0.02/zero/5fadb538_nohash_1.wav,zero,seen_other,other,yes,other,0.8964,2_A만틀림,,,
+2_A만틀림/zero__A-right__B-other__8a90cf67_nohash_1.wav,speech_commands_v0.02/zero/8a90cf67_nohash_1.wav,zero,seen_other,other,right,other,0.9656,2_A만틀림,,소리가 작거나 잡음이 큼,화자 8a90cf67: 전 대역 큰 잡음(SNR 10 dB)
+2_A만틀림/zero__A-right__B-other__8a90cf67_nohash_2.wav,speech_commands_v0.02/zero/8a90cf67_nohash_2.wav,zero,seen_other,other,right,other,0.9966,2_A만틀림,,소리가 작거나 잡음이 큼,화자 8a90cf67: 전 대역 큰 잡음(SNR 11 dB)
+1_B만틀림/zero__A-other__B-go__c2d15ea5_nohash_0.wav,speech_commands_v0.02/zero/c2d15ea5_nohash_0.wav,zero,seen_other,other,other,go,0.7551,1_B만틀림,,,
+1_B만틀림/zero__A-other__B-go__c842b5e4_nohash_0.wav,speech_commands_v0.02/zero/c842b5e4_nohash_0.wav,zero,seen_other,other,other,go,0.733,1_B만틀림,,,
+2_A만틀림/zero__A-go__B-other__e11fbc6e_nohash_3.wav,speech_commands_v0.02/zero/e11fbc6e_nohash_3.wav,zero,seen_other,other,go,other,0.7413,2_A만틀림,,,
